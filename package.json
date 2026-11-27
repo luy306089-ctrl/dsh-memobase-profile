@@ -1,0 +1,64 @@
+{
+  "name": "dsh-memobase-profile",
+  "version": "0.3.0",
+  "description": "Connect every DSH session to your own Memobase backend: capture turns, inject the long-term user profile into the system prompt, and expose a memobase_profile tool. Bring your own baseUrl / API key / userId.",
+  "type": "module",
+  "main": "plugin.js",
+  "license": "MIT",
+  "author": {
+    "name": "luyong"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luy306089-ctrl/dsh-memobase-profile.git"
+  },
+  "homepage": "https://github.com/luy306089-ctrl/dsh-memobase-profile#readme",
+  "bugs": {
+    "url": "https://github.com/luy306089-ctrl/dsh-memobase-profile/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "plugin.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20.11",
+    "dsh": ">=0.2.1-rc.1 <0.3.0"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-plugin-market",
+    "memobase",
+    "memory",
+    "long-term-memory",
+    "user-profile"
+  ],
+  "exports": {
+    ".": "./plugin.js",
+    "./package.json": "./package.json"
+  }
+}
